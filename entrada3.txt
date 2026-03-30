@@ -1,0 +1,2 @@
+empleado interno ana1 departamento ventas nivel 25 ;
+recurso repo123 tipo codigo ;

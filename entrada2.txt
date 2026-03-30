@@ -1,0 +1,2 @@
+empleado externo maria99 proyecto nexa nivel 14
+permitir externo si nivel >= 10 -> vpn

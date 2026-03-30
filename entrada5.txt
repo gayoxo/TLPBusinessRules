@@ -1,0 +1,6 @@
+interno proyecto ventas carlos12
+abc1234
+abc12
+abc12345
+20 21 0
+>= <= == <>
